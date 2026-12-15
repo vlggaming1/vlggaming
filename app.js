@@ -92,7 +92,7 @@ const mods = [
     kind: 'BUSSID LIVERY', version: '-',
     price: 'FREE',
     description: 'BUS MOD BY : BUSSID LIONKING | LIVERY BY : VLG GAMING',
-    features: ['1', '2', '3'],
+    features: ['1', '3 LIVERYS AVAILABLIE IN THIS PACK', '3'],
     image: 'image/mg b 3 in 1.jpg',
     downloadUrl: 'https://sharemods.com/vd0pscl8vo3o/3_In_1_Pack_For_MG_Gliderz_Bus.zip.html', passkey: 'CHANGE_ME_008'
   }
@@ -347,8 +347,8 @@ function openModal(mod) {
   els.modalAccessText.textContent = mod.access === 'passkey'
     ? 'Passkey access is enabled for this release. The website owner must configure a real passkey and a download URL in app.js before publishing.'
     : mod.access === 'inquiry'
-      ? 'This is listed as a paid release. Contact the creator for current availability and delivery details.'
-      : 'This is listed as a free community download. The owner must add its direct download URL in app.js to activate the download button.';
+      ? 'This is a paid release. Contact the author for purchasing details.'
+      : 'This is a free release. Separately uploaded video for this file password, kindly check my youtube chennal videos.';
   els.passkeyArea.hidden = mod.access !== 'passkey';
   els.inquiryLink.hidden = mod.access !== 'inquiry';
   els.directDownloadLink.hidden = mod.access !== 'direct' || !mod.downloadUrl;
