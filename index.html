@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090c">
+  <meta name="description" content="VLG GAMING - Indian bus mods, ETS2 mods, traffic mods, liveries and sound packs.">
+  <title>VLG GAMING</title>
+  <link rel="icon" href="image/vlg icon.jpg" type="">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="VLG Gaming home">
+      <span class="brand-symbol"><b>V</b><b>L</b><b>G</b></span>
+      <span class="brand-wordmark">GAMING</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-link active" href="index.html">🏠︎ <span>HOME</span></a>
+      <a class="nav-link" href="#ets2" id="ets2HeaderLink">ETS2</a>
+      <a class="nav-link" href="#bussid" id="bussidHeaderLink">BUSSID</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="social-link youtube" href="https://youtube.com/@vlg_gaming_1" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
+      <a class="social-link instagram" href="https://www.instagram.com/vlg_gaming_1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">🅾</a>
+      <a class="social-link discord" href="https://discord.gg/mrPDnF78q" target="_blank" rel="noopener noreferrer" aria-label="Discord">🎮</a>
+      <a class="login-link" href="contact.html">✉ <span>ABOUT</span></a>
+    </div>
+  </header>
+
+  <div class="site-layout" id="home">
+    <aside class="sidebar" aria-label="Mod filters">
+      <label class="search-box" for="searchInput">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search mods..." autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+
+      <section class="side-panel">
+        <h2 class="side-heading"><span>▦</span> CATEGORIES</h2>
+        <div class="category-list" id="categoryList">
+          <button class="category-button selected" type="button" data-category="all"><span>▦</span><span>All Mods</span><b data-count="all">8</b></button>
+          <button class="category-button" type="button" data-category="bus"><span>▣</span><span>ETS2</span><b data-count="bus">4</b></button>
+          <button class="category-button" type="button" data-category="bussid"><span>▰</span><span>BUSSID</span><b data-count="bussid">3</b></button>
+          <button class="category-button" type="button" data-category="audio"><span>♫</span><span>Audio Mods</span><b data-count="audio">1</b></button>
+          <button class="category-button" type="button" data-category="skin & livery"><span>✎</span><span>Liveries</span><b data-count="skin & livery">0</b></button>
+          <button class="category-button" type="button" data-category="other"><span>◇</span><span>Other Mods</span><b data-count="other">0</b></button>
+        </div>
+      </section>
+
+      <section class="side-panel">
+        <h2 class="side-heading"><span>⚑</span> FILTERS</h2>
+        <label class="check-row"><input id="freeOnly" type="checkbox"><span class="fake-check"></span><span>Free Mods</span><b data-count="free">7</b></label>
+        <label class="check-row"><input id="paidOnly" type="checkbox"><span class="fake-check"></span><span>Paid Mods</span><b data-count="paid">1</b></label>
+      </section>
+
+      <section class="side-panel">
+        <h2 class="side-heading"><span>⚙</span> GAME VERSION</h2>
+        <label class="check-row"><input class="version-filter" type="checkbox" value="1.63"><span class="fake-check"></span><span>ETS2 1.63+</span></label>
+        <label class="check-row"><input class="version-filter" type="checkbox" value="1.62"><span class="fake-check"></span><span>ETS2 1.62</span></label>
+        <label class="check-row"><input class="version-filter" type="checkbox" value="1.50"><span class="fake-check"></span><span>ETS2 1.50 – 1.61</span></label>
+        <label class="check-row"><input class="version-filter" type="checkbox" value="1.49"><span class="fake-check"></span><span>ETS2 1.49</span></label>
+      </section>
+
+      <div class="sidebar-note">
+        <span class="pulse-dot"></span>
+        <div><strong>VLG MOD LIBRARY</strong><small>Community-made releases</small></div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+      <section class="hero-banner" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> VLG GAMING PRESENTS</p>
+          <h1 id="heroTitle">EXPLORE OUR<br><em>MOD</em> LIBRARY</h1>
+          <p class="hero-subtitle">ETS2 <i>|</i> BUSSID <i>|</i> BUS MODS <i>|</i> LIVERIES <i>|</i> TRAFFIC <i>|</i> SOUND PACKS</p>
+          <a class="hero-button" href="#mods">EXPLORE MODS <b>→</b></a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-glow"></div>
+          <img src="image/VLG Banner.png" alt="banner" onerror="this.style.display='none'">
+          <span class="hero-side-mark">VLG<br><b>GAMING</b></span>
+        </div>
+        <div class="hero-red-slash slash-one"></div>
+        <div class="hero-red-slash slash-two"></div>
+      </section>
+
+      <section class="stats-row" aria-label="Library information">
+        <div class="stat-item"><span class="stat-icon">⇩</span><div><strong id="statDownloads">08</strong><small>MOD RELEASES</small></div></div>
+        <div class="stat-item"><span class="stat-icon">▣</span><div><strong>03</strong><small>MOD CATEGORIES</small></div></div>
+        <div class="stat-item"><span class="stat-icon">◇</span><div><strong>02</strong><small>PAID RELEASE</small></div></div>
+        <div class="stat-item"><span class="stat-icon">✦</span><div><strong>FREE + PAID</strong><small>COMMUNITY MODS</small></div></div>
+      </section>
+
+      <section class="category-tiles" aria-label="Browse by category">
+        <button class="category-tile tile-bus" type="button" data-jump-category="bus"><span class="tile-icon">▣</span><span><b>ETS2</b></span><b data-count="bus">3</b><i>›</i></button>
+        <button class="category-tile tile-traffic" type="button" data-jump-category="bussid"><span class="tile-icon">▰</span><span><b>BUSSID</b></span><b data-count="bussid">3</b><i>›</i></button>
+        <button class="category-tile tile-audio" type="button" data-jump-category="audio"><span class="tile-icon">♫</span><span><b>AUDIO MODS</b></span><b data-count="audio">3</b><i>›</i></button>
+        <button class="category-tile tile-livery" type="button" data-jump-category="skin & livery"><span class="tile-icon">✎</span><span><b>SKIN & LIVERIES</b></span><b data-count="skin & livery">0</b><i>›</i></button>
+        <button class="category-tile tile-other" type="button" data-jump-category="other"><span class="tile-icon">◇</span><span><b>OTHER MODS</b></span><b data-count="other">3</b><i>›</i></button>
+      </section>
+
+      <section class="mods-section" id="mods">
+        <div class="section-heading">
+          <div><p class="section-kicker">DISCOVER THE COLLECTION</p><h2><span>//</span> LATEST MODS</h2></div>
+          <div class="sort-control"><label for="sortSelect">SORT BY</label><select id="sortSelect"><option value="latest">Latest</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></div>
+        </div>
+
+        <div class="filter-chips" id="activeFilters" aria-live="polite">
+          <span class="filter-summary" id="resultLabel">SHOWING ALL 08 RELEASES</span>
+          <button type="button" id="clearFilters" class="clear-filters">CLEAR FILTERS ×</button>
+        </div>
+
+        <div class="mod-grid" id="modGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <span>⌕</span><h3>NO MODS FOUND</h3><p>Try another search term or clear your filters.</p>
+          <button type="button" id="emptyReset" class="btn btn-primary">CLEAR FILTERS</button>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-heading">
+          <div><p class="section-kicker">COMMUNITY BUILDS</p><h2><span>//</span> BUS GALLERY</h2></div>
+          <span class="section-side-note">SELECTED VLG PROJECTS</span>
+        </div>
+         
+      </section>
+
+      <section class="bottom-cta" id="tutorials">
+        <div class="cta-emblem">VLG<span>+</span></div>
+        <div><p class="section-kicker">NEED HELP WITH A MOD?</p><h2>BUILD. DRIVE. <em>REPEAT.</em></h2><p>Visit the VLG Gaming channel for tutorials, showcases and mod updates.</p></div>
+        <a class="btn btn-primary" href="https://www.youtube.com/@jk_haran" target="_blank" rel="noopener noreferrer">WATCH TUTORIALS <b>↗</b></a>
+      </section>
+
+      <footer class="site-footer" id="support">
+        <a class="footer-brand" href="#home"><strong>VLG <em>GAMING</em></strong><small>INDIAN BUS MOD COMMUNITY</small></a>
+        <p>© <span id="year"></span> VLG GAMING. All rights reserved.</p>
+        <div class="footer-links"><a href="https://www.youtube.com/@jk_haran" target="_blank" rel="noopener noreferrer">YOUTUBE</a><a href="https://www.instagram.com/jk_scs/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a><a href="https://discord.gg/f2huQsVHZK" target="_blank" rel="noopener noreferrer">DISCORD</a></div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="mod-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" id="modalClose" aria-label="Close dialog">×</button>
+      <p class="modal-kicker">VLG GAMING <span id="modalNumber">VLG / 001</span></p>
+      <div class="modal-image-wrap"><img id="modalImage" src="" alt="Mod preview"></div>
+      <h2 id="modalTitle">MOD DETAILS</h2>
+      <p class="modal-meta" id="modalMeta"></p>
+      <p class="modal-description" id="modalDescription"></p>
+      <h3>FEATURES</h3>
+      <ul class="modal-features" id="modalFeatures"></ul>
+      <p class="access-info" id="modalAccessText"></p>
+      <form id="accessForm" class="access-form" hidden>
+        <label for="passkeyInput">PASSKEY</label>
+        <div class="passkey-row"><input id="passkeyInput" type="password" autocomplete="off" placeholder="Enter your passkey"><button class="btn btn-primary" type="submit">UNLOCK</button></div>
+      </form>
+      <p class="modal-status" id="modalStatus" role="status"></p>
+      <a class="btn btn-primary direct-download-link" id="directDownloadLink" href="#" hidden>DOWNLOAD MOD ↗</a>
+      <a class="btn btn-primary inquiry-link" id="inquiryLink" href="contact.html" target="_blank" rel="noopener noreferrer" hidden>CONTACT ABOUT THIS MOD ↗</a>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
